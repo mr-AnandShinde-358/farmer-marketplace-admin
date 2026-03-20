@@ -1,0 +1,31 @@
+# Node modules
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+
+# Build files
+dist/
+web-build/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Android / iOS
+android/
+ios/
+
+# TypeScript
+*.tsbuildinfo
