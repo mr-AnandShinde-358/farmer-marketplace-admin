@@ -1,6 +1,6 @@
 import { getToken } from "@/store/auth";
 import axios from "axios"
-const BASE_URL = "https://farmer-marketplace-backend-production.up.railway.app/api/v1";
+const BASE_URL = "https://seahorse-app-mb642.ondigitalocean.app/api/v1";
 
 
 const apiClient = axios.create({
